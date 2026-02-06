@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Rose Day 🌹</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(#ffe6e6, #ffd6e8);
+      text-align: center;
+      color: #b30059;
+    }
+
+    .container {
+      padding: 30px 15px;
+    }
+
+    img {
+      width: 200px;
+      max-width: 80%;
+      height: auto;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-top: 15px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 400px;
+      margin: 15px auto;
+      line-height: 1.6;
+    }
+
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- Rose Image -->
+    
+    <h1>Happy Rose Day 🌹</h1>
+    <p>
+      A rose for you to express love, care, and beautiful feelings.
+    </p>
+    <p><strong>— BETU 💖</strong></p>
+  </div>
+</body>
+</html>
